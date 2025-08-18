@@ -13,5 +13,5 @@ O objetivo é servir como estudo e prática na criação de APIs modernas, simpl
 ## 🚀 Como executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/meu-site-api.git
+   git clone https://github.com/thiagoeg2025/meu-site-api.git
 
