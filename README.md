@@ -1,2 +1,17 @@
-# Meu-Site-API
-API em Python usando FastAPI e SQLite para gerenciamento de itens
+# 🖥️ Meu Site API
+
+## 📌 Objetivo
+Este projeto é uma **API REST** desenvolvida em **Python com FastAPI**.  
+O objetivo é servir como estudo e prática na criação de APIs modernas, simples e rápidas, podendo ser base para aplicações futuras.
+
+## 🛠️ Tecnologias utilizadas
+- Python 3.10+  
+- FastAPI  
+- Uvicorn  
+- Git/GitHub  
+
+## 🚀 Como executar
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/meu-site-api.git
+
