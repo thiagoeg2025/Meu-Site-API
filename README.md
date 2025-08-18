@@ -8,7 +8,14 @@ O objetivo é servir como estudo e prática na criação de APIs modernas, simpl
 - Python 3.10+  
 - FastAPI  
 - Uvicorn  
-- Git/GitHub  
+- Git/GitHub
+
+## 💡 Curiosidades e aprendizados
+- Aprendi a estruturar uma API REST de forma modular, separando **models**, **schemas** e **rotas**.
+- Descobri como o **FastAPI** gera automaticamente documentação interativa em `/docs`.
+- Entendi a importância de **requirements.txt** e **.gitignore** para manter o projeto limpo e fácil de compartilhar.
+- Aprendi a usar **Uvicorn** como servidor para rodar a API localmente e testar endpoints.
+
 
 ## 🚀 Como executar
 1. Clone este repositório:
