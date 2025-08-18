@@ -1,0 +1,15 @@
+# IDE / Configurações
+.idea/
+.vscode/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Banco de dados local
+*.db
+
+# Ambiente virtual
+.venv/
+env/
+
